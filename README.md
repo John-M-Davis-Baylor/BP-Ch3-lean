@@ -41,8 +41,8 @@ lake env lean scripts/audit_axioms.lean
 
 The blueprint and API docs are published to GitHub Pages once the repository is public:
 
-- Blueprint: https://texasautiger.github.io/BP-Ch3-lean/blueprint/
-- API docs: https://texasautiger.github.io/BP-Ch3-lean/docs/
+- Blueprint: https://john-m-davis-baylor.github.io/BP-Ch3-lean/blueprint/
+- API docs: https://john-m-davis-baylor.github.io/BP-Ch3-lean/docs/
 
 Deviations from the printed text and reconstructed formulas are recorded in
 [`FORMALIZATION_NOTES.md`](FORMALIZATION_NOTES.md).

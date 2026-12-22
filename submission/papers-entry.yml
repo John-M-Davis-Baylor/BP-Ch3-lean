@@ -9,10 +9,10 @@
     year: 2001
     status: in-review
     paper_url: "https://link.springer.com/book/10.1007/978-1-4612-0201-1"
-    repo_url: "https://github.com/texasautiger/BP-Ch3-lean"
+    repo_url: "https://github.com/John-M-Davis-Baylor/BP-Ch3-lean"
     commit: "33c943bf023aa3bede5d2c5c8134974e73c929a9"
-    blueprint_url: "https://texasautiger.github.io/BP-Ch3-lean/blueprint/"
-    docs_url: "https://texasautiger.github.io/BP-Ch3-lean/docs/"
+    blueprint_url: "https://john-m-davis-baylor.github.io/BP-Ch3-lean/blueprint/"
+    docs_url: "https://john-m-davis-baylor.github.io/BP-Ch3-lean/docs/"
     doi: "10.1007/978-1-4612-0201-1"
     code_license: "Apache-2.0"
     text_license: "CC-BY-4.0"
